@@ -1,18 +1,11 @@
-<h1 align="center">Hi, I'm Yasin Navid 👋</h1>
-<h3 align="center">Data Engineer | Analytics Engineer | BI & Data Solutions</h3>
+# Hi, I'm Yasin Navid 👋
 
-<p align="center">
-  📍 Athens, Greece &nbsp;•&nbsp; 🎓 M.Sc. Data Management &nbsp;•&nbsp; 💼 8+ Years in Data Management & Analytics
-</p>
+#### Data Engineer | Analytics Engineer | BI & Data Solutions
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/yasinnavid">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:yasinnavid@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+📍 Athens, Greece • 🎓 M.Sc. Data Management • 💼 8+ Years in Data Management & Analytics
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yasin%20Navid-262C36?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasinnavid)
+[![Email](https://img.shields.io/badge/Email-yasinnavid%40gmail.com-262C36?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasinnavid@gmail.com)
 
 ---
 
@@ -22,49 +15,26 @@ I'm a **Data Engineer based in Athens, Greece**, with **8+ years of experience**
 
 I build **end-to-end data solutions**, from API ingestion and automated ETL/ELT pipelines to data warehouses, Lakehouse architectures, analytics-ready data models, and interactive BI applications.
 
-My current technical focus is on **Python, SQL, Databricks, Microsoft Fabric, Azure Data Factory, Power BI, Streamlit, PostgreSQL, and modern data engineering architectures**.
+My current technical focus is on **Python, SQL, Databricks, Microsoft Fabric, Azure Data Factory, Power BI, AWS, PostgreSQL, and modern data engineering architectures**.
 
 I particularly enjoy turning complex or fragmented data into **reliable, structured, analytics-ready products** that people can actually use.
-
-```python
-class YasinNavid:
-    role = "Data Engineer"
-    location = "Athens, Greece"
-
-    core_stack = [
-        "Python", "SQL", "Databricks", "Microsoft Fabric",
-        "Azure Data Factory", "Power BI", "PostgreSQL"
-    ]
-
-    interests = [
-        "Data Engineering",
-        "Lakehouse Architecture",
-        "Analytics Engineering",
-        "Data Apps",
-        "Automation"
-    ]
-```
 
 ---
 
 ## 🛠️ Technologies & Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="72" height="72" alt="Python" />&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="72" height="72" alt="SQL" />&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/databricks/FF3621" width="72" height="72" alt="Databricks" />&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" width="72" height="72" alt="Apache Spark" />&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/microsoft/5E5E5E" width="72" height="72" alt="Microsoft Fabric" />
+[![Python](https://img.shields.io/badge/Python-262C36?style=for-the-badge&logo=python&logoColor=FFD43B)](https://www.python.org/)&nbsp;&nbsp;
+[![SQL](https://img.shields.io/badge/SQL-262C36?style=for-the-badge&logo=postgresql&logoColor=FFFFFF)](https://www.postgresql.org/)&nbsp;&nbsp;
+[![Databricks](https://img.shields.io/badge/Databricks-262C36?style=for-the-badge&logo=databricks&logoColor=FF3621)](https://www.databricks.com/)&nbsp;&nbsp;
+[![Apache Spark](https://img.shields.io/badge/Apache%20Spark-262C36?style=for-the-badge&logo=apachespark&logoColor=E25A1C)](https://spark.apache.org/)
 
-<br><br>
+<br>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="72" height="72" alt="AWS" />&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="72" height="72" alt="GitHub" />&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/powerbi/F2C811" width="72" height="72" alt="Power BI" />&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/amazonquicksight/8A4FFF" width="72" height="72" alt="Amazon QuickSight" />
-
-<br><br>
-
-`Python` &nbsp;&nbsp; `SQL` &nbsp;&nbsp; `Databricks` &nbsp;&nbsp; `Apache Spark` &nbsp;&nbsp; `Microsoft Fabric` &nbsp;&nbsp; `AWS` &nbsp;&nbsp; `GitHub` &nbsp;&nbsp; `Power BI` &nbsp;&nbsp; `Amazon QuickSight`
+[![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-262C36?style=for-the-badge&logo=microsoft&logoColor=7FBA00)](https://www.microsoft.com/microsoft-fabric)&nbsp;&nbsp;
+[![AWS](https://img.shields.io/badge/AWS-262C36?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)](https://aws.amazon.com/)&nbsp;&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-262C36?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/)&nbsp;&nbsp;
+[![Power BI](https://img.shields.io/badge/Power%20BI-262C36?style=for-the-badge&logo=powerbi&logoColor=F2C811)](https://powerbi.microsoft.com/)&nbsp;&nbsp;
+[![Amazon QuickSight](https://img.shields.io/badge/Amazon%20QuickSight-262C36?style=for-the-badge&logo=amazonquicksight&logoColor=00A1C9)](https://aws.amazon.com/quicksight/)
 
 ---
 
@@ -116,7 +86,6 @@ An interactive analytical application powered directly by the World Bank Indicat
 - Retrieves public development indicators dynamically from the **World Bank API**.
 - Provides country and indicator filtering across European economies.
 - Includes dynamic KPI cards, country comparisons, an interactive map and historical trends.
-- Deployed as a lightweight analytical web application.
 
 `Python` `Pandas` `World Bank API` `Plotly` `Streamlit`
 
@@ -132,12 +101,33 @@ A lightweight Streamlit data application for interactive exploration of European
 
 - Connects directly to the **Eurostat SDMX API**.
 - Dynamically processes first-time asylum application data.
-- Provides country, nationality and historical trend analysis.
-- Includes interactive KPIs, charts and geographic analysis.
+- Provides country, nationality, KPI, map and historical trend analysis.
 
 `Python` `Pandas` `Eurostat API` `Plotly` `Streamlit`
 
 > 🔗 **[View Project](YOUR_EUROSTAT_APP_REPOSITORY_URL)**
+
+---
+
+## 💡 What I Work With
+
+```text
+Data Sources & APIs
+        ↓
+Python / SQL Ingestion
+        ↓
+ETL / ELT Pipelines
+        ↓
+Data Warehouse / Lakehouse
+        ↓
+Data Quality & Transformation
+        ↓
+Analytics-Ready Data Models
+        ↓
+Power BI / Streamlit / Reporting
+```
+
+My work and portfolio focus on the full path from **raw data to usable analytical products**, rather than isolated scripts or visualizations.
 
 ---
 
@@ -159,15 +149,18 @@ Mehr Astan University
 
 ---
 
+## 📈 GitHub Activity
+
+![Yasin's GitHub statistics](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true)
+![Yasin's top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true)
+
+> Replace `YOUR_GITHUB_USERNAME` with your actual GitHub username.
+
+---
+
 ## 🤝 Let's Connect
 
 I'm interested in **Data Engineering, Analytics Engineering, BI, cloud data platforms, and practical data products**.
 
-<p>
-  <a href="https://www.linkedin.com/in/yasinnavid">
-    <img src="https://img.shields.io/badge/LinkedIn-Yasin%20Navid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:yasinnavid@gmail.com">
-    <img src="https://img.shields.io/badge/Email-yasinnavid%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yasin%20Navid-262C36?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasinnavid)
+[![Email](https://img.shields.io/badge/Email-yasinnavid%40gmail.com-262C36?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasinnavid@gmail.com)
